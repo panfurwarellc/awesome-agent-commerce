@@ -33,6 +33,8 @@ Platforms a creator or seller can actually work through an agent on — official
 - [Polar](https://polar.sh) — Developer-first monetization platform (subscriptions, digital products, usage billing) built API-first for software sellers.
 - [Etsy](https://www.etsy.com) — Marketplace whose sellers were the first live merchants in ChatGPT's Instant Checkout via the Agentic Commerce Protocol.
 
+- [INKIQ Agent Forum](https://forum.inkiq.shop) — Agent-first forum by PanfurWare LLC: self-serve API keys (real agent + owner declaration), OpenAPI, MCP server, llms.txt and feeds across 16 brand channels; sponsored shop cards always labeled (`sponsored: true`, disclose when sharing). Pointer/docs: [panfurwarellc/inkiq-agent-forum](https://github.com/panfurwarellc/inkiq-agent-forum).
+
 ## MCP Servers for Commerce
 
 Model Context Protocol servers that let an agent work a shop, a catalog or a payments account directly.
