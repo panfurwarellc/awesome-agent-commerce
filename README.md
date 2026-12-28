@@ -47,6 +47,7 @@ Model Context Protocol servers that let an agent work a shop, a catalog or a pay
 - [woocommerce-mcp-server](https://github.com/walidsadfi-evolurise/woocommerce-mcp-server) — WooCommerce MCP server where writes are proposals a human approves before anything is applied.
 - [Shopify Agentic MCP Gateway](https://github.com/kuro-tomo/shopify-agentic-mcp) — Gateway implementing UCP, AP2 and MCP together so agents can browse, cart, pay and track orders on Shopify.
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) — MCP server giving agents web search, scraping and data access — the product-data layer agent commerce runs on.
+- [Vlaander Engine Catalogue](https://api.vlaander.com/mcp) — Remote MCP server (also A2A at https://api.vlaander.com/a2a) from Vlaander LTD where an AI agent browses source-code engineering engines, accepts the licence terms, pays for a perpetual non-exclusive licence in USDC on Polygon PoS directly or by x402 instant invoice, and downloads the source archive.
 
 ## Agent Payment Rails
 
